@@ -3,108 +3,104 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Tilawa</title>
-    <style>
-      :root {
-        --bg: #07171d;
-        --panel: rgba(255, 255, 255, 0.06);
-        --panel-border: rgba(255, 255, 255, 0.08);
-        --text: #f7f2e7;
-        --muted: rgba(247, 242, 231, 0.72);
-        --accent: #63e1cb;
-        --accent-dark: #0f4b53;
-        --gold: #e5d1a0;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        margin: 0;
-        min-height: 100vh;
-        font-family: Georgia, "Times New Roman", serif;
-        color: var(--text);
-        background:
-          radial-gradient(circle at top, rgba(99, 225, 203, 0.18), transparent 30%),
-          linear-gradient(180deg, #0a2027 0%, var(--bg) 100%);
-        display: grid;
-        place-items: center;
-        padding: 24px;
-      }
-
-      .shell {
-        width: min(760px, 100%);
-        padding: 32px;
-        border-radius: 28px;
-        background: var(--panel);
-        border: 1px solid var(--panel-border);
-        backdrop-filter: blur(18px);
-        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
-      }
-
-      h1 {
-        margin: 0 0 12px;
-        font-size: clamp(2.25rem, 5vw, 3.5rem);
-        font-weight: 600;
-      }
-
-      p {
-        margin: 0;
-        line-height: 1.6;
-        color: var(--muted);
-      }
-
-      .actions {
-        display: flex;
-        gap: 12px;
-        flex-wrap: wrap;
-        margin-top: 28px;
-      }
-
-      .button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 52px;
-        padding: 0 20px;
-        border-radius: 16px;
-        text-decoration: none;
-        font-weight: 700;
-      }
-
-      .button-primary {
-        background: linear-gradient(135deg, var(--accent) 0%, #3fa99a 100%);
-        color: #07353a;
-      }
-
-      .button-secondary {
-        border: 1px solid var(--panel-border);
-        color: var(--text);
-      }
-
-      .note {
-        margin-top: 24px;
-        font-size: 0.95rem;
-        color: var(--gold);
-      }
-    </style>
+    <title>Tilawa – Koran lesen, hören und auswendig lernen</title>
+    <meta name="description" content="Lerne den Koran mit persönlichen Hifz-Plänen, geführten Übungen und Spracherkennung auswendig. Tilawa für iPhone.">
+    <meta name="theme-color" content="#071d1c">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tilawa">
+    <meta property="og:title" content="Tilawa – Koran lesen, hören und auswendig lernen">
+    <meta property="og:description" content="Lerne den Koran mit persönlichen Hifz-Plänen, geführten Übungen und Spracherkennung auswendig. Tilawa für iPhone.">
+    <meta property="og:url" content="https://www.gettilawa.com/">
+    <link rel="canonical" href="https://www.gettilawa.com/">
+    <link rel="alternate" hreflang="de" href="https://www.gettilawa.com/">
+    <link rel="alternate" hreflang="en" href="https://www.gettilawa.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://www.gettilawa.com/">
+    <link rel="icon" type="image/png" href="./assets/landing/icon.png">
+    <link rel="stylesheet" href="./assets/landing/site.css">
   </head>
   <body>
-    <main class="shell">
-      <h1>Tilawa</h1>
-      <p>
-        Teile Ayat, Audio-Bereiche und Lernpläne plattformunabhängig per Web-Link.
-        Diese Seite ist die gemeinsame Basis für Browser, iPhone und später Android.
-      </p>
-      <div class="actions">
-        <a class="button button-primary" href="/share/">Beispiel-Share öffnen</a>
-        <a class="button button-secondary" href="https://www.gettilawa.com/share/reading?surah=2&from=255&to=257">Ayah-Beispiel</a>
-        <a class="button button-secondary" href="/support/">Support</a>
-      </div>
-      <p class="note">
-        Universal Links greifen auf iOS automatisch, sobald die App mit dieser Domain verknüpft ist.
-      </p>
-    </main>
+    <a class="skip" href="#main">Zum Inhalt</a>
+    <div class="intro">
+      <header class="header wrap">
+        <a class="brand" href="./">
+          <img src="./assets/landing/icon.png" width="38" height="38" alt="">
+          Tilawa
+        </a>
+        <nav class="header-links" aria-label="Hauptnavigation">
+          <a class="header-link" href="#features">Funktionen</a>
+          <div class="languages" role="group" aria-label="Sprache wählen">
+            <a href="./" lang="de" hreflang="de" aria-label="Deutsch" aria-current="page">DE</a>
+            <a href="./en/" lang="en" hreflang="en" aria-label="English">EN</a>
+          </div>
+        </nav>
+      </header>
+      <main id="main">
+        <section class="hero-section" aria-labelledby="hero-title">
+          <div class="hero wrap">
+            <div>
+              <p class="eyebrow">Koran-App für iPhone</p>
+              <h1 id="hero-title">Lerne den Koran<br> <em>auswendig.</em></h1>
+              <p class="lead">Höre die nächste Ayah, sprich sie nach und übe deine Rezitation mit Spracherkennung. Wiederhole, was du gelernt hast, in deinem eigenen Rhythmus.</p>
+              <a class="store" href="https://apps.apple.com/de/app/tilawa-koran-hifz-trainer/id6774777072">Im App Store ansehen</a>
+            </div>
+            <div class="hero-visual">
+              <div class="orbit" aria-hidden="true"></div>
+              <div class="device">
+                <img src="./assets/landing/practice.jpg" alt="Geführte Hifz-Übung mit arabischem Verstext und aktivierter Spracherkennung" width="457" height="1050" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="features" id="features" aria-labelledby="features-title">
+          <div class="wrap">
+            <h2 id="features-title">So übst du mit Tilawa</h2>
+            <div class="feature-list">
+              <article class="feature">
+                <div class="feature-image">
+                  <div class="device">
+                    <img src="./assets/landing/plan.jpg" alt="" width="457" height="1050" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <h3>Dein eigener Hifz-Plan</h3>
+                <p>Wähle eine Sure oder einen Abschnitt, setz dir ein Tagesziel und wiederhole bereits gelernte Ayat.</p>
+              </article>
+              <article class="feature">
+                <div class="feature-image">
+                  <div class="device">
+                    <img src="./assets/landing/audio.jpg" alt="" width="457" height="1050" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <h3>Bewusst zuhören</h3>
+                <p>Wähle einen Rezitator und höre einzelne Ayat oder ganze Abschnitte so oft, wie du sie brauchst.</p>
+              </article>
+              <article class="feature">
+                <div class="feature-image">
+                  <div class="device">
+                    <img src="./assets/landing/reading.jpg" alt="" width="457" height="1050" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <h3>Im Koran lesen</h3>
+                <p>Lies den arabischen Text im Mushaf oder blende bei Bedarf eine Übersetzung ein. Mit Lesezeichen findest du schnell zurück.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section class="outro" aria-labelledby="start-title">
+          <div class="outro-inner wrap">
+            <h2 id="start-title">Mit der nächsten Ayah beginnen</h2>
+            <a class="store" href="https://apps.apple.com/de/app/tilawa-koran-hifz-trainer/id6774777072">Im App Store ansehen</a>
+          </div>
+        </section>
+      </main>
+      <footer class="outro">
+        <div class="footer wrap">
+          <a class="brand" href="./">Tilawa</a>
+          <nav class="footer-links" aria-label="Weitere Links">
+            <a href="./support/">Support</a>
+            <a href="./privacy-policy-de.html">Datenschutz</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
   </body>
-  </html>
+</html>
